@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header,
+main,
+footer {
+    padding: 10px 80px;
+}
+
+header {
+    width: 100%;
+    border: 2px solid;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top{
+    width: 450px;
+   
+    display: flex;
+    justify-content: space-between;
+}
+
+.top nav{
+    cursor: pointer;
+    width: 300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top a{ 
+    color: grey;
+    text-decoration: none;
+    
+}
+
+.top button{
+    background-color: white;
+    cursor: pointer;
+    padding: 10px 20px;
+}
+
+.top a:hover{
+    color: black;
+}
+
+.top button:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    padding: 10px 20px;
+}
+
